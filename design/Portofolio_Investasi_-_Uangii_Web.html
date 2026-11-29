@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-primary-ink": "#051409",
+          "on-error-container": "#ffdad6",
+          "border-active": "rgba(183, 245, 138, 0.34)",
+          "on-primary": "#173800",
+          "on-tertiary-fixed": "#001f25",
+          "surface-variant": "#313633",
+          "on-error": "#690005",
+          "surface-container": "#1c211e",
+          "on-secondary-fixed-variant": "#00531a",
+          "surface-container-highest": "#313633",
+          "secondary-fixed": "#6cff82",
+          "accent-teal": "#71e8b1",
+          "surface-container-high": "rgba(24, 40, 32, 0.85)",
+          "on-surface": "#dfe4df",
+          "on-primary-fixed-variant": "#245100",
+          "on-secondary": "#003910",
+          "on-primary-container": "#3c7115",
+          "on-surface-variant": "#c2c9b7",
+          "outline-variant": "#42493b",
+          "expense-danger": "#fb7185",
+          "inverse-primary": "#366b0e",
+          "error-container": "#93000a",
+          "sidebar-glass": "rgba(10, 17, 14, 0.84)",
+          "primary-fixed-dim": "#9bd770",
+          "on-primary-fixed": "#0a2000",
+          "text-muted": "#93a699",
+          "canvas-elevated": "#0b120f",
+          "on-secondary-container": "#004615",
+          "surface-bright": "#353a37",
+          "secondary": "#47e266",
+          "background": "#101412",
+          "warning-amber": "#fbbf24",
+          "outline": "#8c9382",
+          "surface-container-low": "#181d1a",
+          "inverse-surface": "#dfe4df",
+          "accent-mint": "#5feb9b",
+          "on-tertiary-container": "#006f7e",
+          "inverse-on-surface": "#2d312f",
+          "surface": "#101412",
+          "tertiary": "#ffffff",
+          "tertiary-fixed": "#a2eeff",
+          "primary": "#ffffff",
+          "surface-container-lowest": "#0b0f0d",
+          "income-surplus": "#30d158",
+          "info-cyan": "#38bdf8",
+          "border-hairline": "rgba(183, 245, 138, 0.12)",
+          "on-secondary-fixed": "#002106",
+          "surface-tint": "#9bd770",
+          "secondary-fixed-dim": "#47e266",
+          "tertiary-fixed-dim": "#2fd9f4",
+          "on-tertiary": "#00363e",
+          "surface-dim": "#101412",
+          "on-tertiary-fixed-variant": "#004e5a",
+          "surface-solid": "#101a15",
+          "input-surface": "rgba(8, 14, 11, 0.85)",
+          "secondary-container": "#09bf49",
+          "error": "#ffb4ab",
+          "tertiary-container": "#a2eeff",
+          "on-background": "#dfe4df",
+          "surface-glass": "rgba(16, 26, 21, 0.78)",
+          "canvas-base": "#060a08",
+          "text-primary": "#f2f7f1",
+          "primary-fixed": "#b6f489",
+          "primary-container": "#b6f489"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-lg": "1.375rem",
+          "margin": "1.875rem",
+          "space-xl": "1.875rem",
+          "gutter-lg": "1.5rem",
+          "space-sm": "0.625rem",
+          "gutter": "1.25rem",
+          "space-xs": "0.375rem",
+          "space-md": "1.125rem",
+          "gutter-sm": "0.875rem",
+          "margin-mobile": "1rem"
+        },
+        "fontFamily": {
+          "headline-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "body-base": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "display-hero-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "display-hero": [
+            "Plus Jakarta Sans"
+          ],
+          "label-pill": [
+            "Plus Jakarta Sans"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-xl": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-xl-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "label-nav": [
+            "Plus Jakarta Sans"
+          ],
+          "stat-value": [
+            "Plus Jakarta Sans"
+          ],
+          "micro-label": [
+            "Plus Jakarta Sans"
+          ],
+          "stat-value-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-md": [
+            "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "headline-lg": [
+            "28px",
+            {
+              "lineHeight": "1.22",
+              "letterSpacing": "-0.03em",
+              "fontWeight": "800"
+            }
+          ],
+          "body-base": [
+            "15px",
+            {
+              "lineHeight": "1.55",
+              "letterSpacing": "0",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "16px",
+            {
+              "lineHeight": "1.35",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "700"
+            }
+          ],
+          "display-hero-mobile": [
+            "44px",
+            {
+              "lineHeight": "1.12",
+              "letterSpacing": "-0.04em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-hero": [
+            "72px",
+            {
+              "lineHeight": "1.08",
+              "letterSpacing": "-0.06em",
+              "fontWeight": "500"
+            }
+          ],
+          "label-pill": [
+            "12px",
+            {
+              "lineHeight": "1.3",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "1.5",
+              "letterSpacing": "0",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-xl": [
+            "32px",
+            {
+              "lineHeight": "1.2",
+              "letterSpacing": "-0.035em",
+              "fontWeight": "800"
+            }
+          ],
+          "headline-xl-mobile": [
+            "26px",
+            {
+              "lineHeight": "1.25",
+              "letterSpacing": "-0.025em",
+              "fontWeight": "800"
+            }
+          ],
+          "label-nav": [
+            "14.5px",
+            {
+              "lineHeight": "1.4",
+              "letterSpacing": "0",
+              "fontWeight": "600"
+            }
+          ],
+          "stat-value": [
+            "30px",
+            {
+              "lineHeight": "1.15",
+              "letterSpacing": "-0.035em",
+              "fontWeight": "800"
+            }
+          ],
+          "micro-label": [
+            "11.5px",
+            {
+              "lineHeight": "1.4",
+              "letterSpacing": "0.09em",
+              "fontWeight": "700"
+            }
+          ],
+          "stat-value-mobile": [
+            "24px",
+            {
+              "lineHeight": "1.2",
+              "letterSpacing": "-0.025em",
+              "fontWeight": "800"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "1.6",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-md": [
+            "20px",
+            {
+              "lineHeight": "1.3",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-canvas-base font-body-base text-body-base text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-[264px] bg-sidebar-glass backdrop-blur-2xl z-50 flex flex-col justify-between p-space-md"><div class="flex flex-col gap-space-lg"><div class="flex items-center justify-between px-space-xs"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-fixed to-income-surplus flex items-center justify-center shadow-[0_0_18px_rgba(48,209,88,0.4)]"><span class="material-symbols-outlined text-on-primary-ink text-[22px]">shield_with_heart</span></div><div class="flex items-baseline gap-1"><span class="font-headline-md text-headline-md tracking-tight text-text-primary font-extrabold">uangii</span><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span></div></div><span class="font-micro-label text-micro-label uppercase tracking-wider px-2 py-0.5 rounded-full bg-surface-container-high text-primary-fixed">WEB</span></div><nav class="flex flex-col gap-1.5" data-active-classes="bg-surface-container-high text-primary-fixed shadow-[inset_3px_0_0_0_#b6f489]"><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="beranda" href="#"><span class="material-symbols-outlined text-[20px]">space_dashboard</span><span>Beranda</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="transaksi" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Transaksi</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dompet-rdn" href="#"><span class="material-symbols-outlined text-[20px]">account_balance_wallet</span><span>Dompet &amp; RDN</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav transition-colors bg-surface-container-high text-primary-fixed shadow-[inset_3px_0_0_0_#b6f489]" data-path="investasi" href="#"><span class="material-symbols-outlined text-[20px]">monitoring</span><span>Investasi</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="perencanaan" href="#"><span class="material-symbols-outlined text-[20px]">savings</span><span>Perencanaan</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="analitik" href="#"><span class="material-symbols-outlined text-[20px]">donut_large</span><span>Analitik</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="sync-cadangan" href="#"><span class="material-symbols-outlined text-[20px]">cloud_sync</span><span>Sync &amp; Cadangan</span></a></nav></div><div class="flex flex-col gap-space-sm p-space-sm rounded-xl bg-surface-solid"><div class="flex items-center justify-between"><span class="font-micro-label text-micro-label text-text-muted uppercase tracking-wider">Enkripsi Lokal</span><span class="material-symbols-outlined text-secondary text-[16px]">lock</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Zero-Knowledge AES-256 tersimpan di perangkat.</p></div></aside><div class="pl-[264px]"><header class="fixed top-0 left-[264px] right-0 h-16 bg-surface-glass backdrop-blur-xl z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 px-space-sm py-1 rounded-full bg-surface-container"><span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse shadow-[0_0_8px_#47e266]"></span><span class="font-label-pill text-label-pill text-text-muted">Google Drive: <span class="text-on-surface font-semibold">Sinkron</span></span></div><div class="hidden lg:flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-high"><span class="material-symbols-outlined text-primary-fixed text-[16px]">workspace_premium</span><span class="font-label-pill text-label-pill text-primary-fixed font-semibold">Family VIP (Lifetime)</span></div></div><div class="flex items-center gap-space-md"><button class="h-9 px-space-md rounded-xl bg-gradient-to-r from-primary-fixed to-income-surplus text-on-primary-ink font-label-pill text-label-pill font-bold flex items-center gap-1.5 shadow-[0_8px_24px_-10px_rgba(48,209,88,0.55)] hover:opacity-95 active:scale-95 transition-all"><span class="material-symbols-outlined text-[18px]">add</span><span>Catat Transaksi</span></button><div class="flex items-center gap-2 pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-canvas-base min-h-screen"><div class="flex flex-col w-full">
+<!-- Container with strictly matched obsidian glass cockpit aesthetic -->
+<div class="max-w-[1240px] w-full mx-auto px-6 py-8 flex flex-col gap-8">
+<!-- Top Header Area: Title, Context, and Global Floating Action -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="space-y-1.5">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold tracking-wider uppercase bg-surface-container-high text-accent-mint">
+            Terminal Investasi
+          </span>
+<span class="text-text-muted text-body-sm">• Live Valuasi &amp; Floating P/L</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-text-primary font-extrabold tracking-tight">
+          Portofolio Investasi
+        </h1>
+<p class="font-body-base text-body-base text-text-muted max-w-2xl">
+          Pantau performa saham, reksa dana, emas digital, kripto, Average Price, dan Floating P/L secara akurat dalam satu instrumen terenkripsi.
+        </p>
+</div>
+<div class="flex items-center gap-3">
+<!-- Quick Refresh / Market status pill -->
+<div class="hidden sm:flex items-center gap-2 px-3 py-2 rounded-xl bg-surface-container-low text-text-muted text-body-sm">
+<span class="w-2 h-2 rounded-full bg-income-surplus animate-pulse"></span>
+<span>Pasar Terbuka: <strong class="text-text-primary font-semibold">IHSG +0.38%</strong></span>
+</div>
+<!-- Modal CTA -->
+<button class="h-10 px-4 rounded-xl bg-gradient-to-r from-primary-fixed to-income-surplus text-on-primary-ink font-label-pill text-label-pill font-bold flex items-center gap-2 shadow-[0_8px_24px_-10px_rgba(48,209,88,0.55)] hover:opacity-95 active:scale-95 transition-all" id="open-quick-tx">
+<span class="material-symbols-outlined text-[19px]">add_circle</span>
+<span>Catat Transaksi</span>
+</button>
+</div>
+</div>
+<!-- Top KPI Metrics Grid (3 equal cards with Bioluminescent Net Worth Highlight) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<!-- KPI 1: Total Nilai Portofolio (Hero Mesh) -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-glass backdrop-blur-xl p-6 shadow-xl transition-all duration-300 hover:shadow-2xl">
+<div class="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-secondary/10 blur-3xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-3">
+<span class="font-micro-label text-micro-label uppercase tracking-widest text-text-muted font-bold">Total Nilai Portofolio</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">account_balance</span>
+</div>
+<div class="font-stat-value text-stat-value text-text-primary font-extrabold tracking-tight mb-2">
+          Rp 58.478.058
+        </div>
+<div class="flex items-center gap-1.5 text-body-sm text-text-muted font-medium">
+<span class="material-symbols-outlined text-accent-mint text-[16px]">sync_saved_locally</span>
+<span>Berdasarkan harga terkini manual / live</span>
+</div>
+</div>
+<!-- KPI 2: Total Modal (Cost Basis) -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-glass backdrop-blur-xl p-6 shadow-xl transition-all duration-300">
+<div class="flex items-center justify-between mb-3">
+<span class="font-micro-label text-micro-label uppercase tracking-widest text-text-muted font-bold">Total Modal (Cost Basis)</span>
+<span class="material-symbols-outlined text-text-muted text-[20px]">receipt_long</span>
+</div>
+<div class="font-stat-value text-stat-value text-text-primary font-extrabold tracking-tight mb-2">
+          Rp 58.353.805
+        </div>
+<div class="flex items-center gap-1.5 text-body-sm text-text-muted font-medium">
+<span class="material-symbols-outlined text-text-muted text-[16px]">calculate</span>
+<span>Average Price × Total Unit akumulatif</span>
+</div>
+</div>
+<!-- KPI 3: Floating P/L (Luminous Glow Indicator) -->
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-surface-glass via-surface-container-high to-surface-solid backdrop-blur-xl p-6 shadow-xl transition-all duration-300">
+<div class="absolute -left-6 -bottom-6 w-32 h-32 rounded-full bg-income-surplus/15 blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-3">
+<span class="font-micro-label text-micro-label uppercase tracking-widest text-accent-mint font-bold">Floating P/L (Unrealized)</span>
+<div class="flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-income-surplus/20 text-income-surplus text-[12px] font-bold">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span>Surplus</span>
+</div>
+</div>
+<div class="font-stat-value text-stat-value text-income-surplus font-extrabold tracking-tight mb-2 flex items-baseline gap-2">
+<span>+Rp 124.253</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">(+0.21%)</span>
+</div>
+<div class="flex items-center gap-1.5 text-body-sm text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-income-surplus text-[16px]">check_circle</span>
+<span>Keuntungan belum terealisasi</span>
+</div>
+</div>
+</div>
+<!-- Main Content Split: Left (Assets Matrix & Analytics) | Right (Form Panel) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-7">
+<!-- LEFT: Asset Matrix (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<!-- Asset Allocation Graphic & Quick Filter Tabs -->
+<div class="p-5 rounded-2xl bg-surface-glass backdrop-blur-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-4 w-full sm:w-auto">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary-fixed">
+<!-- Mini SVG Pie Breakdown Chart -->
+<svg class="w-8 h-8" viewbox="0 0 36 36">
+<circle cx="18" cy="18" fill="none" r="14" stroke="currentColor" stroke-opacity="0.15" stroke-width="4"></circle>
+<circle cx="18" cy="18" fill="none" r="14" stroke="#30d158" stroke-dasharray="68 100" stroke-linecap="round" stroke-width="4"></circle>
+<circle cx="18" cy="18" fill="none" r="14" stroke="#fbbf24" stroke-dasharray="16 100" stroke-dashoffset="-68" stroke-linecap="round" stroke-width="4"></circle>
+<circle cx="18" cy="18" fill="none" r="14" stroke="#38bdf8" stroke-dasharray="8 100" stroke-dashoffset="-84" stroke-linecap="round" stroke-width="4"></circle>
+</svg>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-text-primary">Distribusi Portofolio</div>
+<div class="font-body-sm text-body-sm text-text-muted">74% Reksa Dana • 18% Emas • 8% Kripto/Saham</div>
+</div>
+</div>
+<!-- Filter Pills -->
+<div class="flex items-center gap-1.5 p-1 rounded-xl bg-surface-container-lowest w-full sm:w-auto overflow-x-auto">
+<button class="px-3 py-1.5 rounded-lg text-label-pill font-label-pill bg-surface-container-high text-primary-fixed shadow-sm">Semua</button>
+<button class="px-3 py-1.5 rounded-lg text-label-pill font-label-pill text-text-muted hover:text-on-surface transition-colors">Reksa Dana</button>
+<button class="px-3 py-1.5 rounded-lg text-label-pill font-label-pill text-text-muted hover:text-on-surface transition-colors">Saham</button>
+<button class="px-3 py-1.5 rounded-lg text-label-pill font-label-pill text-text-muted hover:text-on-surface transition-colors">Emas</button>
+<button class="px-3 py-1.5 rounded-lg text-label-pill font-label-pill text-text-muted hover:text-on-surface transition-colors">Kripto</button>
+</div>
+</div>
+<!-- Asset Cards Section Header -->
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md text-text-primary font-bold">Daftar Aset Portofolio</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-body-sm font-semibold text-text-muted">5 Aset</span>
+</div>
+<span class="text-body-sm text-text-muted">Diperbarui: Hari ini, 14:32</span>
+</div>
+<!-- The Asset Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Card 1: ABF Bond Index Fund -->
+<div class="group relative rounded-2xl bg-surface-glass backdrop-blur-xl p-5 flex flex-col justify-between transition-all duration-200 hover:bg-surface-container-high hover:translate-y-[-2px]">
+<div>
+<div class="flex items-start justify-between gap-3 mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold group-hover:text-primary-fixed transition-colors">
+                    ABF Bond Index Fund
+                  </h3>
+<p class="font-body-sm text-body-sm text-text-muted">Obligasi Negara Indonesia</p>
+</div>
+<span class="px-2.5 py-1 rounded-full text-[10.5px] font-bold tracking-wider uppercase bg-surface-container-highest text-accent-teal">
+                  REKSADANA
+                </span>
+</div>
+<!-- Nilai & P/L -->
+<div class="my-3">
+<div class="font-headline-lg text-headline-lg text-text-primary font-extrabold tracking-tight">
+                  Rp 13.569.639
+                </div>
+<div class="flex items-center gap-1.5 font-label-pill text-label-pill text-expense-danger font-semibold mt-0.5">
+<span class="material-symbols-outlined text-[15px]">arrow_downward</span>
+<span>-Rp 66.251 (-0.5%)</span>
+</div>
+</div>
+<!-- Unit, Avg Price, Current Price detail table -->
+<div class="py-2.5 px-3 rounded-xl bg-surface-container-lowest/70 text-body-sm grid grid-cols-3 gap-2 text-center my-3">
+<div class="flex flex-col items-start">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Unit</span>
+<span class="font-semibold text-text-primary text-[13px]">234,254</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Avg Rp</span>
+<span class="font-semibold text-text-primary text-[13px]">58.210</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Skrg Rp</span>
+<span class="font-semibold text-accent-teal text-[13px]">57.927</span>
+</div>
+</div>
+</div>
+<!-- Actions Row -->
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2 px-3 rounded-xl bg-surface-container hover:bg-surface-variant text-text-primary font-label-pill text-label-pill font-semibold flex items-center justify-center gap-1.5 transition-colors" onclick="triggerUpdateModal('ABF Bond Index Fund', '57927')">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>Update Harga</span>
+</button>
+<button class="w-9 h-9 rounded-xl bg-surface-container hover:bg-expense-danger/20 hover:text-expense-danger text-text-muted flex items-center justify-center transition-colors" title="Hapus Aset">
+<span class="material-symbols-outlined text-[17px]">close</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Bahana Likuid Syariah -->
+<div class="group relative rounded-2xl bg-surface-glass backdrop-blur-xl p-5 flex flex-col justify-between transition-all duration-200 hover:bg-surface-container-high hover:translate-y-[-2px]">
+<div>
+<div class="flex items-start justify-between gap-3 mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold group-hover:text-primary-fixed transition-colors">
+                    Bahana Likuid Syariah
+                  </h3>
+<p class="font-body-sm text-body-sm text-text-muted">Pasar Uang Syariah</p>
+</div>
+<span class="px-2.5 py-1 rounded-full text-[10.5px] font-bold tracking-wider uppercase bg-surface-container-highest text-accent-teal">
+                  REKSADANA
+                </span>
+</div>
+<!-- Nilai & P/L -->
+<div class="my-3">
+<div class="font-headline-lg text-headline-lg text-text-primary font-extrabold tracking-tight">
+                  Rp 15.183.980
+                </div>
+<div class="flex items-center gap-1.5 font-label-pill text-label-pill text-income-surplus font-semibold mt-0.5">
+<span class="material-symbols-outlined text-[15px]">arrow_upward</span>
+<span>+Rp 89.221 (+0.6%)</span>
+</div>
+</div>
+<!-- Unit, Avg Price, Current Price -->
+<div class="py-2.5 px-3 rounded-xl bg-surface-container-lowest/70 text-body-sm grid grid-cols-3 gap-2 text-center my-3">
+<div class="flex flex-col items-start">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Unit</span>
+<span class="font-semibold text-text-primary text-[13px]">11.500,14</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Avg Rp</span>
+<span class="font-semibold text-text-primary text-[13px]">1.313</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Skrg Rp</span>
+<span class="font-semibold text-income-surplus text-[13px]">1.320</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2 px-3 rounded-xl bg-surface-container hover:bg-surface-variant text-text-primary font-label-pill text-label-pill font-semibold flex items-center justify-center gap-1.5 transition-colors" onclick="triggerUpdateModal('Bahana Likuid Syariah', '1320')">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>Update Harga</span>
+</button>
+<button class="w-9 h-9 rounded-xl bg-surface-container hover:bg-expense-danger/20 hover:text-expense-danger text-text-muted flex items-center justify-center transition-colors" title="Hapus Aset">
+<span class="material-symbols-outlined text-[17px]">close</span>
+</button>
+</div>
+</div>
+<!-- Card 3: BTC / Bitcoin -->
+<div class="group relative rounded-2xl bg-surface-glass backdrop-blur-xl p-5 flex flex-col justify-between transition-all duration-200 hover:bg-surface-container-high hover:translate-y-[-2px]">
+<div>
+<div class="flex items-start justify-between gap-3 mb-2">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-warning-amber/15 text-warning-amber flex items-center justify-center font-bold text-xs">
+                    ₿
+                  </div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold group-hover:text-primary-fixed transition-colors">
+                      BTC
+                    </h3>
+<p class="font-body-sm text-body-sm text-text-muted">Bitcoin Core Sat</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full text-[10.5px] font-bold tracking-wider uppercase bg-surface-container-highest text-warning-amber">
+                  KRIPTO
+                </span>
+</div>
+<!-- Nilai & P/L -->
+<div class="my-3">
+<div class="font-headline-lg text-headline-lg text-text-primary font-extrabold tracking-tight">
+                  Rp 85
+                </div>
+<div class="flex items-center gap-1.5 font-label-pill text-label-pill text-expense-danger font-semibold mt-0.5">
+<span class="material-symbols-outlined text-[15px]">arrow_downward</span>
+<span>-Rp 16 (-15.9%)</span>
+</div>
+</div>
+<!-- Unit, Avg Price, Current Price -->
+<div class="py-2.5 px-3 rounded-xl bg-surface-container-lowest/70 text-body-sm grid grid-cols-3 gap-2 text-center my-3">
+<div class="flex flex-col items-start">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Unit</span>
+<span class="font-semibold text-text-primary text-[13px]">0,001 unit</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Avg Rp</span>
+<span class="font-semibold text-text-primary text-[13px]">73.000</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Skrg Rp</span>
+<span class="font-semibold text-expense-danger text-[13px]">61.400</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2 px-3 rounded-xl bg-surface-container hover:bg-surface-variant text-text-primary font-label-pill text-label-pill font-semibold flex items-center justify-center gap-1.5 transition-colors" onclick="triggerUpdateModal('BTC', '61400')">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>Update Harga</span>
+</button>
+<button class="w-9 h-9 rounded-xl bg-surface-container hover:bg-expense-danger/20 hover:text-expense-danger text-text-muted flex items-center justify-center transition-colors" title="Hapus Aset">
+<span class="material-symbols-outlined text-[17px]">close</span>
+</button>
+</div>
+</div>
+<!-- Card 4: Grow Optima Dinamis -->
+<div class="group relative rounded-2xl bg-surface-glass backdrop-blur-xl p-5 flex flex-col justify-between transition-all duration-200 hover:bg-surface-container-high hover:translate-y-[-2px]">
+<div>
+<div class="flex items-start justify-between gap-3 mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold group-hover:text-primary-fixed transition-colors">
+                    Grow Optima Dinamis
+                  </h3>
+<p class="font-body-sm text-body-sm text-text-muted">Campuran Saham &amp; Pendapatan</p>
+</div>
+<span class="px-2.5 py-1 rounded-full text-[10.5px] font-bold tracking-wider uppercase bg-surface-container-highest text-accent-teal">
+                  REKSADANA
+                </span>
+</div>
+<!-- Nilai & P/L -->
+<div class="my-3">
+<div class="font-headline-lg text-headline-lg text-text-primary font-extrabold tracking-tight">
+                  Rp 66.881
+                </div>
+<div class="flex items-center gap-1.5 font-label-pill text-label-pill text-expense-danger font-semibold mt-0.5">
+<span class="material-symbols-outlined text-[15px]">arrow_downward</span>
+<span>-Rp 1.047 (-1.5%)</span>
+</div>
+</div>
+<!-- Unit, Avg Price, Current Price -->
+<div class="py-2.5 px-3 rounded-xl bg-surface-container-lowest/70 text-body-sm grid grid-cols-3 gap-2 text-center my-3">
+<div class="flex flex-col items-start">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Unit</span>
+<span class="font-semibold text-text-primary text-[13px]">63,582</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Avg Rp</span>
+<span class="font-semibold text-text-primary text-[13px]">1.068</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-micro-label text-[10px] text-text-muted uppercase">Skrg Rp</span>
+<span class="font-semibold text-expense-danger text-[13px]">1.052</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2 px-3 rounded-xl bg-surface-container hover:bg-surface-variant text-text-primary font-label-pill text-label-pill font-semibold flex items-center justify-center gap-1.5 transition-colors" onclick="triggerUpdateModal('Grow Optima Dinamis', '1052')">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>Update Harga</span>
+</button>
+<button class="w-9 h-9 rounded-xl bg-surface-container hover:bg-expense-danger/20 hover:text-expense-danger text-text-muted flex items-center justify-center transition-colors" title="Hapus Aset">
+<span class="material-symbols-outlined text-[17px]">close</span>
+</button>
+</div>
+</div>
+<!-- Card 5: Emas Antam Digital (Span 2 or grid auto) -->
+<div class="group relative rounded-2xl bg-surface-glass backdrop-blur-xl p-5 flex flex-col justify-between transition-all duration-200 hover:bg-surface-container-high hover:translate-y-[-2px] md:col-span-2">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="w-2.5 h-2.5 rounded-full bg-warning-amber"></span>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold group-hover:text-primary-fixed transition-colors">
+                    Emas Antam Digital (CertiCard)
+                  </h3>
+<span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase bg-surface-container-highest text-warning-amber">
+                    LOGAM MULIA
+                  </span>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">Fisik Vault Pegadaian / Brankas LM</p>
+</div>
+<div class="flex items-baseline gap-3">
+<div class="font-headline-lg text-headline-lg text-text-primary font-extrabold tracking-tight">
+                  Rp 4.875.000
+                </div>
+<div class="flex items-center gap-1 font-label-pill text-label-pill text-income-surplus font-semibold">
+<span class="material-symbols-outlined text-[15px]">trending_up</span>
+<span>+Rp 210.000 (+4.5%)</span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="flex items-center gap-6 text-body-sm text-on-surface-variant">
+<span>Total Fisik: <strong class="text-text-primary">3,5000 Gram</strong></span>
+<span>Avg Beli: <strong class="text-text-primary">Rp 1.332.857/gr</strong></span>
+<span>Harga Sekarang: <strong class="text-income-surplus font-bold">Rp 1.392.857/gr</strong></span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-4 py-1.5 rounded-xl bg-surface-container hover:bg-surface-variant text-text-primary font-label-pill text-label-pill font-semibold flex items-center gap-1.5 transition-colors" onclick="triggerUpdateModal('Emas Antam Digital', '1392857')">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Update Kurs LM</span>
+</button>
+<button class="w-8 h-8 rounded-xl bg-surface-container hover:bg-expense-danger/20 hover:text-expense-danger text-text-muted flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Privacy & Local Security Banner -->
+<div class="p-4 rounded-xl bg-surface-solid flex items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div>
+<div class="font-label-pill text-label-pill text-text-primary font-semibold">Kalkulasi Mandiri Offline-First</div>
+<div class="font-body-sm text-body-sm text-text-muted">Data kepemilikan dan harga beli tersimpan privat pada IndexedDB lokal browser Anda.</div>
+</div>
+</div>
+<span class="text-micro-label text-micro-label text-accent-mint uppercase font-bold tracking-wider hidden sm:inline-block">AES-256 SECURED</span>
+</div>
+</div>
+<!-- RIGHT: 'Tambah Aset Investasi' Cockpit Form Panel (4 cols) -->
+<div class="lg:col-span-4">
+<div class="sticky top-24 rounded-2xl bg-surface-glass backdrop-blur-2xl p-6 shadow-2xl flex flex-col gap-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-fixed shadow-[0_0_8px_#b6f489]"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary font-extrabold tracking-tight">
+                Tambah Aset Investasi
+              </h2>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[20px]">add_chart</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">
+            Tambahkan instrumen aset baru ke dalam kalkulasi modal dan estimasi valuasi portfolio Anda.
+          </p>
+<form class="flex flex-col gap-4" id="form-tambah-aset" onsubmit="event.preventDefault(); simulateAddAsset();">
+<!-- Field 1: Kode / Ticker -->
+<div class="flex flex-col gap-1.5">
+<label class="font-micro-label text-micro-label uppercase tracking-wider text-text-muted font-bold flex items-center justify-between">
+<span>Kode / Ticker</span>
+<span class="text-[11px] text-accent-mint font-normal">Contoh: BBCA.JK</span>
+</label>
+<div class="relative">
+<input class="w-full h-11 px-3.5 rounded-xl bg-input-surface text-text-primary placeholder:text-text-muted text-body-base outline-none transition-all focus:bg-surface-container" id="inp-ticker" placeholder="Contoh: BBCA.JK, ANTM, BTC" required="" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[18px] text-text-muted">search</span>
+</div>
+</div>
+<!-- Field 2: Nama Aset -->
+<div class="flex flex-col gap-1.5">
+<label class="font-micro-label text-micro-label uppercase tracking-wider text-text-muted font-bold">
+                Nama Aset Lengkap
+              </label>
+<input class="w-full h-11 px-3.5 rounded-xl bg-input-surface text-text-primary placeholder:text-text-muted text-body-base outline-none transition-all focus:bg-surface-container" id="inp-nama" placeholder="Contoh: Bank Central Asia Tbk" required="" type="text"/>
+</div>
+<!-- Field 3: Instrumen Select -->
+<div class="flex flex-col gap-1.5">
+<label class="font-micro-label text-micro-label uppercase tracking-wider text-text-muted font-bold">
+                Kategori Instrumen
+              </label>
+<div class="relative">
+<select class="w-full h-11 px-3.5 pr-8 rounded-xl bg-input-surface text-text-primary text-body-base outline-none appearance-none transition-all focus:bg-surface-container cursor-pointer" id="inp-instrumen">
+<option class="bg-surface-container text-text-primary" value="Saham">Saham (IDX)</option>
+<option class="bg-surface-container text-text-primary" selected="" value="Reksa Dana">Reksa Dana</option>
+<option class="bg-surface-container text-text-primary" value="Emas">Emas / Logam Mulia</option>
+<option class="bg-surface-container text-text-primary" value="Kripto">Kripto (Crypto)</option>
+<option class="bg-surface-container text-text-primary" value="Obligasi / SBN">Obligasi Negara / SBN</option>
+<option class="bg-surface-container text-text-primary" value="P2P Lending">P2P &amp; Lainnya</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[18px] text-text-muted pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Two Col: Unit & Harga Beli -->
+<div class="grid grid-cols-2 gap-3">
+<!-- Field 4: Unit / Lembar -->
+<div class="flex flex-col gap-1.5">
+<label class="font-micro-label text-micro-label uppercase tracking-wider text-text-muted font-bold">
+                  Jumlah Unit / Lot
+                </label>
+<input class="w-full h-11 px-3.5 rounded-xl bg-input-surface text-text-primary placeholder:text-text-muted text-body-base outline-none transition-all focus:bg-surface-container" id="inp-unit" placeholder="100" required="" step="any" type="number"/>
+</div>
+<!-- Field 5: Harga Rata-rata Beli -->
+<div class="flex flex-col gap-1.5">
+<label class="font-micro-label text-micro-label uppercase tracking-wider text-text-muted font-bold">
+                  Avg Beli (Rp)
+                </label>
+<input class="w-full h-11 px-3.5 rounded-xl bg-input-surface text-text-primary placeholder:text-text-muted text-body-base outline-none transition-all focus:bg-surface-container" id="inp-avg-price" placeholder="9400" required="" type="number"/>
+</div>
+</div>
+<!-- Field 6: Harga Terkini -->
+<div class="flex flex-col gap-1.5">
+<label class="font-micro-label text-micro-label uppercase tracking-wider text-text-muted font-bold flex items-center justify-between">
+<span>Harga Terkini (Rp)</span>
+<span class="text-secondary text-[11px] font-semibold cursor-pointer hover:underline" onclick="fetchLiveMarket()">Ambil Live Kurs</span>
+</label>
+<input class="w-full h-11 px-3.5 rounded-xl bg-input-surface text-text-primary placeholder:text-text-muted text-body-base outline-none transition-all focus:bg-surface-container" id="inp-current-price" placeholder="10250" required="" type="number"/>
+</div>
+<!-- Real-time Summary preview pill inside form -->
+<div class="p-3 rounded-xl bg-surface-container-lowest/80 text-body-sm flex items-center justify-between" id="preview-calc">
+<span class="text-text-muted">Estimasi Modal Aset:</span>
+<span class="font-bold text-text-primary tracking-tight" id="preview-cost-basis">Rp 0</span>
+</div>
+<!-- Submit CTA -->
+<button class="w-full h-12 mt-1 rounded-xl bg-gradient-to-r from-primary-fixed via-secondary-fixed to-income-surplus text-on-primary-ink font-label-nav text-label-nav font-extrabold flex items-center justify-center gap-2 shadow-[0_8px_24px_-8px_rgba(48,209,88,0.6)] hover:brightness-105 active:scale-[0.98] transition-all" type="submit">
+<span class="material-symbols-outlined text-[20px]">bookmark_add</span>
+<span>Simpan Aset</span>
+</button>
+</form>
+<!-- Tip Card -->
+<div class="p-3.5 rounded-xl bg-surface-container-high text-body-sm flex items-start gap-2.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-warning-amber text-[18px] shrink-0 mt-0.5">tips_and_updates</span>
+<span class="text-[12.5px] leading-relaxed">Untuk dividen saham atau bunga kupon SBN, Anda dapat mencatatnya langsung di menu Transaksi sebagai arus kas surplus.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Update Price Dialog Modal -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-canvas-base/80 backdrop-blur-md hidden p-4" id="modal-update">
+<div class="relative w-full max-w-md rounded-2xl bg-surface-glass backdrop-blur-2xl p-6 shadow-2xl flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-accent-mint">
+<span class="material-symbols-outlined text-[18px]">currency_exchange</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">Update Nilai / Harga</h3>
+<p class="font-body-sm text-body-sm text-text-muted" id="modal-asset-name">Aset Terpilih</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-variant text-text-muted flex items-center justify-center" onclick="closeUpdateModal()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-micro-label text-micro-label uppercase text-text-muted font-bold">Harga Terkini Per Unit (NAV / Kurs)</label>
+<div class="relative">
+<span class="absolute left-3 top-3 text-text-muted font-bold text-body-sm">Rp</span>
+<input class="w-full h-11 pl-10 pr-3.5 rounded-xl bg-input-surface text-text-primary text-body-base outline-none focus:bg-surface-container" id="modal-price-input" type="number"/>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-2.5 rounded-xl bg-surface-container hover:bg-surface-variant text-text-muted font-label-pill text-label-pill font-semibold transition-colors" onclick="closeUpdateModal()">
+          Batal
+        </button>
+<button class="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-primary-fixed to-income-surplus text-on-primary-ink font-label-pill text-label-pill font-bold shadow-md hover:opacity-95 transition-opacity" onclick="saveUpdatedPrice()">
+          Simpan Nilai
+        </button>
+</div>
+</div>
+</div>
+<!-- Micro-interaction script -->
+<script>
+    // Live calculation for the creation form
+    const unitInput = document.getElementById('inp-unit');
+    const avgInput = document.getElementById('inp-avg-price');
+    const previewCost = document.getElementById('preview-cost-basis');
+
+    function updatePreview() {
+      const u = parseFloat(unitInput?.value) || 0;
+      const p = parseFloat(avgInput?.value) || 0;
+      const total = u * p;
+      if (previewCost) {
+        previewCost.textContent = 'Rp ' + total.toLocaleString('id-ID');
+      }
+    }
+
+    unitInput?.addEventListener('input', updatePreview);
+    avgInput?.addEventListener('input', updatePreview);
+
+    // Modal controls
+    const modal = document.getElementById('modal-update');
+    const modalName = document.getElementById('modal-asset-name');
+    const modalPrice = document.getElementById('modal-price-input');
+
+    function triggerUpdateModal(name, price) {
+      if (modal && modalName && modalPrice) {
+        modalName.textContent = name;
+        modalPrice.value = price;
+        modal.classList.remove('hidden');
+      }
+    }
+
+    function closeUpdateModal() {
+      if (modal) {
+        modal.classList.add('hidden');
+      }
+    }
+
+    function saveUpdatedPrice() {
+      alert('Harga aset ' + modalName.textContent + ' diperbarui ke Rp ' + parseInt(modalPrice.value || 0).toLocaleString('id-ID'));
+      closeUpdateModal();
+    }
+
+    function simulateAddAsset() {
+      const ticker = document.getElementById('inp-ticker').value;
+      const nama = document.getElementById('inp-nama').value;
+      alert('Aset ' + ticker + ' (' + nama + ') berhasil ditambahkan ke portofolio Anda!');
+      document.getElementById('form-tambah-aset').reset();
+      updatePreview();
+    }
+
+    function fetchLiveMarket() {
+      const ticker = document.getElementById('inp-ticker').value;
+      if (!ticker) {
+        alert('Isi kode ticker terlebih dahulu (misal: BBCA.JK atau BTC)');
+        return;
+      }
+      document.getElementById('inp-current-price').value = 9850;
+      alert('Kurs terkini ' + ticker + ' berhasil disinkronkan ke Rp 9.850');
+    }
+  </script>
+</div></main></div></body></html>

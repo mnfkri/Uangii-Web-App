@@ -1,0 +1,337 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-primary-ink": "#051409",
+          "on-error-container": "#ffdad6",
+          "border-active": "rgba(183, 245, 138, 0.34)",
+          "on-primary": "#173800",
+          "on-tertiary-fixed": "#001f25",
+          "surface-variant": "#313633",
+          "on-error": "#690005",
+          "surface-container": "#1c211e",
+          "on-secondary-fixed-variant": "#00531a",
+          "surface-container-highest": "#313633",
+          "secondary-fixed": "#6cff82",
+          "accent-teal": "#71e8b1",
+          "surface-container-high": "rgba(24, 40, 32, 0.85)",
+          "on-surface": "#dfe4df",
+          "on-primary-fixed-variant": "#245100",
+          "on-secondary": "#003910",
+          "on-primary-container": "#3c7115",
+          "on-surface-variant": "#c2c9b7",
+          "outline-variant": "#42493b",
+          "expense-danger": "#fb7185",
+          "inverse-primary": "#366b0e",
+          "error-container": "#93000a",
+          "sidebar-glass": "rgba(10, 17, 14, 0.84)",
+          "primary-fixed-dim": "#9bd770",
+          "on-primary-fixed": "#0a2000",
+          "text-muted": "#93a699",
+          "canvas-elevated": "#0b120f",
+          "on-secondary-container": "#004615",
+          "surface-bright": "#353a37",
+          "secondary": "#47e266",
+          "background": "#101412",
+          "warning-amber": "#fbbf24",
+          "outline": "#8c9382",
+          "surface-container-low": "#181d1a",
+          "inverse-surface": "#dfe4df",
+          "accent-mint": "#5feb9b",
+          "on-tertiary-container": "#006f7e",
+          "inverse-on-surface": "#2d312f",
+          "surface": "#101412",
+          "tertiary": "#ffffff",
+          "tertiary-fixed": "#a2eeff",
+          "primary": "#ffffff",
+          "surface-container-lowest": "#0b0f0d",
+          "income-surplus": "#30d158",
+          "info-cyan": "#38bdf8",
+          "border-hairline": "rgba(183, 245, 138, 0.12)",
+          "on-secondary-fixed": "#002106",
+          "surface-tint": "#9bd770",
+          "secondary-fixed-dim": "#47e266",
+          "tertiary-fixed-dim": "#2fd9f4",
+          "on-tertiary": "#00363e",
+          "surface-dim": "#101412",
+          "on-tertiary-fixed-variant": "#004e5a",
+          "surface-solid": "#101a15",
+          "input-surface": "rgba(8, 14, 11, 0.85)",
+          "secondary-container": "#09bf49",
+          "error": "#ffb4ab",
+          "tertiary-container": "#a2eeff",
+          "on-background": "#dfe4df",
+          "surface-glass": "rgba(16, 26, 21, 0.78)",
+          "canvas-base": "#060a08",
+          "text-primary": "#f2f7f1",
+          "primary-fixed": "#b6f489",
+          "primary-container": "#b6f489"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-lg": "1.375rem",
+          "margin": "1.875rem",
+          "space-xl": "1.875rem",
+          "gutter-lg": "1.5rem",
+          "space-sm": "0.625rem",
+          "gutter": "1.25rem",
+          "space-xs": "0.375rem",
+          "space-md": "1.125rem",
+          "gutter-sm": "0.875rem",
+          "margin-mobile": "1rem"
+        },
+        "fontFamily": {
+          "headline-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "body-base": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "display-hero-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "display-hero": [
+            "Plus Jakarta Sans"
+          ],
+          "label-pill": [
+            "Plus Jakarta Sans"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-xl": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-xl-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "label-nav": [
+            "Plus Jakarta Sans"
+          ],
+          "stat-value": [
+            "Plus Jakarta Sans"
+          ],
+          "micro-label": [
+            "Plus Jakarta Sans"
+          ],
+          "stat-value-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-md": [
+            "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "headline-lg": [
+            "28px",
+            {
+              "lineHeight": "1.22",
+              "letterSpacing": "-0.03em",
+              "fontWeight": "800"
+            }
+          ],
+          "body-base": [
+            "15px",
+            {
+              "lineHeight": "1.55",
+              "letterSpacing": "0",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "16px",
+            {
+              "lineHeight": "1.35",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "700"
+            }
+          ],
+          "display-hero-mobile": [
+            "44px",
+            {
+              "lineHeight": "1.12",
+              "letterSpacing": "-0.04em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-hero": [
+            "72px",
+            {
+              "lineHeight": "1.08",
+              "letterSpacing": "-0.06em",
+              "fontWeight": "500"
+            }
+          ],
+          "label-pill": [
+            "12px",
+            {
+              "lineHeight": "1.3",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "1.5",
+              "letterSpacing": "0",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-xl": [
+            "32px",
+            {
+              "lineHeight": "1.2",
+              "letterSpacing": "-0.035em",
+              "fontWeight": "800"
+            }
+          ],
+          "headline-xl-mobile": [
+            "26px",
+            {
+              "lineHeight": "1.25",
+              "letterSpacing": "-0.025em",
+              "fontWeight": "800"
+            }
+          ],
+          "label-nav": [
+            "14.5px",
+            {
+              "lineHeight": "1.4",
+              "letterSpacing": "0",
+              "fontWeight": "600"
+            }
+          ],
+          "stat-value": [
+            "30px",
+            {
+              "lineHeight": "1.15",
+              "letterSpacing": "-0.035em",
+              "fontWeight": "800"
+            }
+          ],
+          "micro-label": [
+            "11.5px",
+            {
+              "lineHeight": "1.4",
+              "letterSpacing": "0.09em",
+              "fontWeight": "700"
+            }
+          ],
+          "stat-value-mobile": [
+            "24px",
+            {
+              "lineHeight": "1.2",
+              "letterSpacing": "-0.025em",
+              "fontWeight": "800"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "1.6",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-md": [
+            "20px",
+            {
+              "lineHeight": "1.3",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-canvas-base font-body-base text-body-base text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-[264px] bg-sidebar-glass backdrop-blur-2xl z-50 flex flex-col justify-between p-space-md"><div class="flex flex-col gap-space-lg"><div class="flex items-center justify-between px-space-xs"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-fixed to-income-surplus flex items-center justify-center shadow-[0_0_18px_rgba(48,209,88,0.4)]"><span class="material-symbols-outlined text-on-primary-ink text-[22px]">shield_with_heart</span></div><div class="flex items-baseline gap-1"><span class="font-headline-md text-headline-md tracking-tight text-text-primary font-extrabold">uangii</span><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span></div></div><span class="font-micro-label text-micro-label uppercase tracking-wider px-2 py-0.5 rounded-full bg-surface-container-high text-primary-fixed">WEB</span></div><nav class="flex flex-col gap-1.5" data-active-classes="bg-surface-container-high text-primary-fixed shadow-[inset_3px_0_0_0_#b6f489]"><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav transition-colors bg-surface-container-high text-primary-fixed shadow-[inset_3px_0_0_0_#b6f489]" data-path="beranda" href="#"><span class="material-symbols-outlined text-[20px]">space_dashboard</span><span>Beranda</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="transaksi" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Transaksi</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dompet-rdn" href="#"><span class="material-symbols-outlined text-[20px]">account_balance_wallet</span><span>Dompet &amp; RDN</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="investasi" href="#"><span class="material-symbols-outlined text-[20px]">monitoring</span><span>Investasi</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="perencanaan" href="#"><span class="material-symbols-outlined text-[20px]">savings</span><span>Perencanaan</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="analitik" href="#"><span class="material-symbols-outlined text-[20px]">donut_large</span><span>Analitik</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-xl font-label-nav text-label-nav text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="sync-cadangan" href="#"><span class="material-symbols-outlined text-[20px]">cloud_sync</span><span>Sync &amp; Cadangan</span></a></nav></div><div class="flex flex-col gap-space-sm p-space-sm rounded-xl bg-surface-solid"><div class="flex items-center justify-between"><span class="font-micro-label text-micro-label text-text-muted uppercase tracking-wider">Enkripsi Lokal</span><span class="material-symbols-outlined text-secondary text-[16px]">lock</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Zero-Knowledge AES-256 tersimpan di perangkat.</p></div></aside><div class="pl-[264px]"><header class="fixed top-0 left-[264px] right-0 h-16 bg-surface-glass backdrop-blur-xl z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 px-space-sm py-1 rounded-full bg-surface-container"><span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse shadow-[0_0_8px_#47e266]"></span><span class="font-label-pill text-label-pill text-text-muted">Google Drive: <span class="text-on-surface font-semibold">Sinkron</span></span></div><div class="hidden lg:flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-high"><span class="material-symbols-outlined text-primary-fixed text-[16px]">workspace_premium</span><span class="font-label-pill text-label-pill text-primary-fixed font-semibold">Family VIP (Lifetime)</span></div></div><div class="flex items-center gap-space-md"><button class="h-9 px-space-md rounded-xl bg-gradient-to-r from-primary-fixed to-income-surplus text-on-primary-ink font-label-pill text-label-pill font-bold flex items-center gap-1.5 shadow-[0_8px_24px_-10px_rgba(48,209,88,0.55)] hover:opacity-95 active:scale-95 transition-all"><span class="material-symbols-outlined text-[18px]">add</span><span>Catat Transaksi</span></button><div class="flex items-center gap-2 pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-canvas-base min-h-screen"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1140px] mx-auto px-6 py-5 flex flex-col gap-5">
+<!-- Top Bar: Context Heading & Quick Catat Trigger -->
+<div class="flex items-center justify-between gap-4 pb-1"><div class="flex items-center gap-3"><h1 class="font-headline-lg text-[24px] text-text-primary tracking-tight font-bold">Beranda</h1><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-surface-container text-secondary"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>Live</span></div><div class="flex items-center gap-2"><button class="h-8 px-3.5 rounded-lg bg-primary-fixed text-on-primary-ink font-label-pill text-[12.5px] font-semibold flex items-center gap-1.5 hover:opacity-90 active:scale-95 transition-all shadow-sm" id="btnQuickAdd"><span class="material-symbols-outlined text-[16px]">add</span><span>Catat Transaksi</span></button></div></div>
+<!-- Quick Natural Language Input Bar & Dynamic Quick-Action Badges -->
+<div class="flex flex-col gap-2.5"><div class="relative w-full rounded-xl bg-surface-solid border border-white/10 px-3 py-1.5 flex items-center justify-between shadow-sm transition-all duration-200 focus-within:border-secondary/60 focus-within:shadow-[0_0_0_1px_rgba(71,226,102,0.3)]"><div class="flex items-center gap-2.5 flex-1 min-w-0 pr-2"><span class="material-symbols-outlined text-[18px] text-text-muted shrink-0">search</span><input class="w-full bg-transparent font-body-base text-[13.5px] text-text-primary placeholder:text-text-muted focus:outline-none tracking-normal" id="quickInput" placeholder="Ketik transaksi cepat (cth: 'Kopi 28rb BCA')..." type="text"></div><button class="h-7 px-2.5 rounded-md bg-surface-container-high hover:bg-surface-container-highest text-text-primary font-label-pill text-[12px] font-medium flex items-center gap-1 transition-colors shrink-0" id="btnSubmitQuick"><span>Catat</span><kbd class="text-[10px] text-text-muted px-1 py-0.5 bg-surface-container rounded font-mono">↵</kbd></button></div><div class="flex items-center gap-1.5 overflow-x-auto text-[11.5px] font-medium text-text-muted"><span class="text-[11px] uppercase tracking-wider px-1 text-text-muted/70 shrink-0 font-semibold">Pintas</span><button class="px-2.5 py-1 rounded-md bg-surface-container-low hover:bg-surface-container text-on-surface hover:text-text-primary transition-colors shrink-0">Investasi</button><button class="px-2.5 py-1 rounded-md bg-surface-container-low hover:bg-surface-container text-on-surface hover:text-text-primary transition-colors shrink-0">Perencanaan</button><button class="px-2.5 py-1 rounded-md bg-surface-container-low hover:bg-surface-container text-on-surface hover:text-text-primary transition-colors shrink-0">Analitik</button><button class="px-2.5 py-1 rounded-md bg-surface-container-low hover:bg-surface-container text-on-surface hover:text-text-primary transition-colors shrink-0">Sync</button></div></div>
+<!-- 3-Column Financial KPI Snapshot Row -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3"><div class="rounded-xl bg-surface-solid border border-white/10 p-3.5 shadow-sm flex flex-col justify-between"><div class="flex items-center justify-between text-text-muted text-[11.5px] font-medium"><span class="uppercase tracking-wider font-semibold">Kekayaan Bersih</span><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-income-surplus/10 text-income-surplus">+4.2%</span></div><div class="mt-2.5 flex items-baseline justify-between"><span class="font-stat-value text-[21px] text-text-primary font-bold tracking-tight">Rp 10.495.637</span><span class="text-[11.5px] text-text-muted">9 akun</span></div><div class="mt-2 w-full bg-surface-container rounded-full h-1 overflow-hidden"><div class="bg-secondary h-full rounded-full w-[78%]"></div></div></div><div class="rounded-xl bg-surface-solid border border-white/10 p-3.5 shadow-sm flex flex-col justify-between"><div class="flex items-center justify-between text-text-muted text-[11.5px] font-medium"><span class="uppercase tracking-wider font-semibold">Pemasukan</span><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-income-surplus/10 text-income-surplus">+Rp 3.76M</span></div><div class="mt-2.5 flex items-baseline justify-between"><span class="font-stat-value text-[21px] text-income-surplus font-bold tracking-tight">+Rp 23.563.393</span><span class="text-[11.5px] text-text-muted">12 tx</span></div><div class="mt-2 w-full bg-surface-container rounded-full h-1 overflow-hidden"><div class="bg-income-surplus h-full rounded-full w-[84%]"></div></div></div><div class="rounded-xl bg-surface-solid border border-white/10 p-3.5 shadow-sm flex flex-col justify-between"><div class="flex items-center justify-between text-text-muted text-[11.5px] font-medium"><span class="uppercase tracking-wider font-semibold">Pengeluaran</span><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-expense-danger/10 text-expense-danger">72% limit</span></div><div class="mt-2.5 flex items-baseline justify-between"><span class="font-stat-value text-[21px] text-expense-danger font-bold tracking-tight">-Rp 19.796.179</span><span class="text-[11.5px] text-secondary font-medium">Aman</span></div><div class="mt-2 w-full bg-surface-container rounded-full h-1 overflow-hidden"><div class="bg-expense-danger h-full rounded-full w-[72%]"></div></div></div></div>
+<!-- Asymmetrical Cockpit Grid: 1.2fr Ledger & 0.8fr Analytics -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start"><div class="lg:col-span-7 flex flex-col gap-2.5 bg-surface-solid border border-white/10 rounded-xl p-4 shadow-sm"><div class="flex items-center justify-between pb-1 border-b border-white/5"><div class="flex items-center gap-2"><h2 class="font-headline-sm text-[14px] font-semibold text-text-primary">Transaksi Terbaru</h2><span class="text-[11px] text-text-muted px-1.5 py-0.2 rounded bg-surface-container">Hari ini</span></div><a class="text-[12px] text-secondary hover:text-primary-fixed transition-colors font-medium flex items-center gap-0.5" href="#"><span>Lihat semua</span><span class="material-symbols-outlined text-[13px]">chevron_right</span></a></div><div class="flex flex-col gap-1" id="txList"><div class="group flex items-center justify-between px-2.5 py-2 rounded-lg hover:bg-surface-container-high transition-colors"><div class="flex items-center gap-2.5 min-w-0"><div class="flex flex-col min-w-0"><span class="text-[13px] font-semibold text-text-primary truncate">Penyesuaian Saldo</span><span class="text-[11px] text-text-muted">Family • Jago</span></div></div><div class="flex items-center gap-2.5 shrink-0"><span class="text-[13px] font-semibold font-mono text-expense-danger">-Rp 26.370</span><button class="opacity-0 group-hover:opacity-100 text-text-muted hover:text-text-primary transition-opacity text-[15px]"><span class="material-symbols-outlined text-[15px]">more_horiz</span></button></div></div><div class="group flex items-center justify-between px-2.5 py-2 rounded-lg hover:bg-surface-container-high transition-colors"><div class="flex items-center gap-2.5 min-w-0"><div class="flex flex-col min-w-0"><span class="text-[13px] font-semibold text-text-primary truncate">Makan Malam</span><span class="text-[11px] text-text-muted">Makan Minum • BCA</span></div></div><div class="flex items-center gap-2.5 shrink-0"><span class="text-[13px] font-semibold font-mono text-expense-danger">-Rp 35.000</span><button class="opacity-0 group-hover:opacity-100 text-text-muted hover:text-text-primary transition-opacity text-[15px]"><span class="material-symbols-outlined text-[15px]">more_horiz</span></button></div></div><div class="group flex items-center justify-between px-2.5 py-2 rounded-lg hover:bg-surface-container-high transition-colors"><div class="flex items-center gap-2.5 min-w-0"><div class="flex flex-col min-w-0"><span class="text-[13px] font-semibold text-text-primary truncate">Main Ps5</span><span class="text-[11px] text-text-muted">Hobby • Jago</span></div></div><div class="flex items-center gap-2.5 shrink-0"><span class="text-[13px] font-semibold font-mono text-expense-danger">-Rp 75.000</span><button class="opacity-0 group-hover:opacity-100 text-text-muted hover:text-text-primary transition-opacity text-[15px]"><span class="material-symbols-outlined text-[15px]">more_horiz</span></button></div></div><div class="group flex items-center justify-between px-2.5 py-2 rounded-lg hover:bg-surface-container-high transition-colors"><div class="flex items-center gap-2.5 min-w-0"><div class="flex flex-col min-w-0"><span class="text-[13px] font-semibold text-text-primary truncate">Terima Pembayaran dari Ami</span><span class="text-[11px] text-text-muted">Hutang &amp; Piutang • BCA</span></div></div><div class="flex items-center gap-2.5 shrink-0"><span class="text-[13px] font-semibold font-mono text-income-surplus">+Rp 130.075</span><button class="opacity-0 group-hover:opacity-100 text-text-muted hover:text-text-primary transition-opacity text-[15px]"><span class="material-symbols-outlined text-[15px]">more_horiz</span></button></div></div><div class="group flex items-center justify-between px-2.5 py-2 rounded-lg hover:bg-surface-container-high transition-colors"><div class="flex items-center gap-2.5 min-w-0"><div class="flex flex-col min-w-0"><span class="text-[13px] font-semibold text-text-primary truncate">Terima Pembayaran dari Imad</span><span class="text-[11px] text-text-muted">Hutang &amp; Piutang • BCA</span></div></div><div class="flex items-center gap-2.5 shrink-0"><span class="text-[13px] font-semibold font-mono text-income-surplus">+Rp 153.725</span><button class="opacity-0 group-hover:opacity-100 text-text-muted hover:text-text-primary transition-opacity text-[15px]"><span class="material-symbols-outlined text-[15px]">more_horiz</span></button></div></div></div></div><div class="lg:col-span-5 flex flex-col gap-3"><div class="flex flex-col gap-3 bg-surface-solid border border-white/10 rounded-xl p-4 shadow-sm"><div class="flex items-center justify-between pb-1 border-b border-white/5"><h2 class="font-headline-sm text-[14px] font-semibold text-text-primary">Kategori Pengeluaran</h2><span class="text-[11px] font-semibold text-text-muted uppercase tracking-wider">Bulan Ini</span></div><div class="flex flex-col gap-2.5"><div class="flex flex-col gap-1"><div class="flex items-center justify-between text-[12px]"><span class="text-text-primary font-medium flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Investasi</span><span class="text-text-muted"><span class="text-text-primary font-semibold font-mono">Rp 11.70M</span> (59%)</span></div><div class="w-full bg-surface-container rounded-full h-1 overflow-hidden"><div class="bg-secondary h-full rounded-full w-[59%]"></div></div></div><div class="flex flex-col gap-1"><div class="flex items-center justify-between text-[12px]"><span class="text-text-primary font-medium flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-accent-teal"></span>Makan Minum</span><span class="text-text-muted"><span class="text-text-primary font-semibold font-mono">Rp 2.00M</span> (10%)</span></div><div class="w-full bg-surface-container rounded-full h-1 overflow-hidden"><div class="bg-accent-teal h-full rounded-full w-[10%]"></div></div></div><div class="flex flex-col gap-1"><div class="flex items-center justify-between text-[12px]"><span class="text-text-primary font-medium flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-info-cyan"></span>Transportasi</span><span class="text-text-muted"><span class="text-text-primary font-semibold font-mono">Rp 1.11M</span> (6%)</span></div><div class="w-full bg-surface-container rounded-full h-1 overflow-hidden"><div class="bg-info-cyan h-full rounded-full w-[6%]"></div></div></div><div class="flex flex-col gap-1"><div class="flex items-center justify-between text-[12px]"><span class="text-text-primary font-medium flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-warning-amber"></span>Hutang &amp; Piutang</span><span class="text-text-muted"><span class="text-text-primary font-semibold font-mono">Rp 1.08M</span> (5%)</span></div><div class="w-full bg-surface-container rounded-full h-1 overflow-hidden"><div class="bg-warning-amber h-full rounded-full w-[5%]"></div></div></div><div class="flex flex-col gap-1"><div class="flex items-center justify-between text-[12px]"><span class="text-text-primary font-medium flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span>Utilitas</span><span class="text-text-muted"><span class="text-text-primary font-semibold font-mono">Rp 1.04M</span> (5%)</span></div><div class="w-full bg-surface-container rounded-full h-1 overflow-hidden"><div class="bg-primary-fixed h-full rounded-full w-[5%]"></div></div></div></div></div><div class="rounded-xl bg-surface-solid border border-white/10 px-3.5 py-3 flex items-center justify-between shadow-sm"><div class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px] text-income-surplus">verified</span><div class="flex flex-col"><span class="text-[12.5px] font-semibold text-text-primary">Skor Tabungan Sehat</span><span class="text-[11px] text-text-muted">Surplus arus kas 16%</span></div></div><span class="text-income-surplus text-[16px] font-bold font-mono">A+</span></div></div></div>
+</div>
+</div>
+<script>
+  (function() {
+    const quickInput = document.getElementById('quickInput');
+    const submitBtn = document.getElementById('btnSubmitQuick');
+    const quickAddBtn = document.getElementById('btnQuickAdd');
+    const txList = document.getElementById('txList');
+
+    function handleQuickInput() {
+      const val = quickInput.value.trim();
+      if (!val) {
+        quickInput.focus();
+        return;
+      }
+
+      // Add a simulated entry to visual feed
+      const newTx = document.createElement('div');
+      newTx.className = 'group flex items-center justify-between p-3.5 rounded-xl bg-surface-container-high transition-all duration-300 animate-pulse';
+      newTx.innerHTML = `
+        <div class="flex items-center gap-3.5 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-secondary/15 flex items-center justify-center text-secondary shrink-0">
+            <span class="material-symbols-outlined text-[20px]">check_circle</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-label-nav text-label-nav text-text-primary font-bold truncate">${val}</span>
+            <div class="flex items-center gap-2 text-text-muted font-body-sm text-[12.5px]">
+              <span>Hari ini</span>
+              <span class="w-1 h-1 rounded-full bg-text-muted/40"></span>
+              <span class="px-1.5 py-0.2 rounded bg-surface-container text-on-surface-variant font-medium">Input Cepat</span>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <span class="font-stat-value text-[16px] text-primary-fixed font-bold tracking-tight">Tersimpan</span>
+        </div>
+      `;
+
+      txList.insertBefore(newTx, txList.firstChild);
+      quickInput.value = '';
+      setTimeout(() => {
+        newTx.classList.remove('animate-pulse');
+      }, 800);
+    }
+
+    if (submitBtn) {
+      submitBtn.addEventListener('click', handleQuickInput);
+    }
+
+    if (quickInput) {
+      quickInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          handleQuickInput();
+        }
+      });
+    }
+
+    if (quickAddBtn) {
+      quickAddBtn.addEventListener('click', () => {
+        quickInput.focus();
+        quickInput.placeholder = 'Ketik nominal & kategori...';
+      });
+    }
+  })();
+</script></main></div>
+
+</body></html>

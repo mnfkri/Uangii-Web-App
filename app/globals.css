@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+
+  --color-canvas-base: #060a08;
+  --color-canvas-elevated: #0b120f;
+  --color-surface: #101412;
+  --color-surface-dim: #101412;
+  --color-surface-solid: #101a15;
+  --color-surface-glass: rgba(16, 26, 21, 0.78);
+  --color-sidebar-glass: rgba(10, 17, 14, 0.84);
+  --color-surface-container-lowest: #0b0f0d;
+  --color-surface-container-low: #181d1a;
+  --color-surface-container: #1c211e;
+  --color-surface-container-high: rgba(24, 40, 32, 0.85);
+  --color-surface-container-highest: #313633;
+  --color-surface-variant: #313633;
+  --color-surface-bright: #353a37;
+  --color-input-surface: rgba(8, 14, 11, 0.85);
+
+  --color-primary: #ffffff;
+  --color-on-primary: #173800;
+  --color-primary-fixed: #b6f489;
+  --color-primary-fixed-dim: #9bd770;
+  --color-primary-container: #b6f489;
+  --color-on-primary-ink: #051409;
+  --color-on-primary-fixed: #0a2000;
+  --color-on-primary-fixed-variant: #245100;
+  --color-on-primary-container: #3c7115;
+
+  --color-secondary: #47e266;
+  --color-secondary-fixed: #6cff82;
+  --color-secondary-fixed-dim: #47e266;
+  --color-secondary-container: #09bf49;
+  --color-on-secondary: #003910;
+  --color-on-secondary-fixed: #002106;
+  --color-on-secondary-fixed-variant: #00531a;
+  --color-on-secondary-container: #004615;
+
+  --color-income-surplus: #30d158;
+  --color-expense-danger: #fb7185;
+  --color-warning-amber: #fbbf24;
+  --color-info-cyan: #38bdf8;
+  --color-accent-teal: #71e8b1;
+  --color-accent-mint: #5feb9b;
+
+  --color-text-primary: #f2f7f1;
+  --color-on-surface: #dfe4df;
+  --color-on-background: #dfe4df;
+  --color-on-surface-variant: #c2c9b7;
+  --color-text-muted: #93a699;
+  --color-outline: #8c9382;
+  --color-outline-variant: #42493b;
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+  --color-on-error: #690005;
+  --color-on-error-container: #ffdad6;
+  --color-border-active: rgba(183, 245, 138, 0.34);
+  --color-border-hairline: rgba(183, 245, 138, 0.12);
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #060a08;
+    color: #dfe4df;
+    overscroll-behavior: none;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(147, 166, 153, 0.25) transparent;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

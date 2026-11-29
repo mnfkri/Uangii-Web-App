@@ -1,0 +1,8 @@
+{
+  "name": "Uangii Web",
+  "description": "Kokpit keuangan pribadi terenkripsi dengan pelacakan transaksi, dompet & RDN, portofolio investasi, perencanaan anggaran, dan analitik visual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
